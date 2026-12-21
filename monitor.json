@@ -1,0 +1,28 @@
+{
+  "checked": "2026-12-21T13:51:11Z",
+  "sources": {
+    "djmag": {
+      "status": "ok",
+      "recentItems": 15,
+      "signals": 0
+    },
+    "mixmag": {
+      "status": "ok",
+      "recentItems": 80,
+      "signals": 0
+    },
+    "musicradar": {
+      "status": "ok",
+      "recentItems": 50,
+      "signals": 0
+    },
+    "attack": {
+      "status": "ok",
+      "recentItems": 10,
+      "signals": 0
+    }
+  },
+  "edition": "2026-12-18T00:00:00Z",
+  "changes": [],
+  "evidence": []
+}
