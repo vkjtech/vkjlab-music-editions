@@ -1,0 +1,367 @@
+{
+  "schema": 2,
+  "publisher": "VKJLAB · Direzioni musicali dicembre 2026",
+  "published": "2026-12-18T00:00:00Z",
+  "expires": "2027-03-18T00:00:00Z",
+  "trends": [
+    {
+      "style": "tech-house",
+      "bpm": 128,
+      "swing": 0.28,
+      "intensity": 0.66,
+      "density": 0.55,
+      "evolution": {
+        "melody": "answering",
+        "rhythm": "syncopated",
+        "bass": "short",
+        "harmony": "triads",
+        "arrangement": "balanced",
+        "phraseBars": 4,
+        "brightness": 0.58,
+        "sounds": {
+          "bass": "saw",
+          "chords": "stab",
+          "lead": "chop",
+          "drums": "909",
+          "fx": "dark"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        },
+        {
+          "name": "SoundCloud · Minimal Tech House 2026",
+          "url": "https://soundcloud.com/stories/post/minimal-tech-house-playlist"
+        }
+      ]
+    },
+    {
+      "style": "minimal-deep-tech",
+      "bpm": 129,
+      "swing": 0.33,
+      "intensity": 0.6,
+      "density": 0.48,
+      "evolution": {
+        "melody": "economical",
+        "rhythm": "spacious",
+        "bass": "short",
+        "harmony": "sevenths",
+        "arrangement": "balanced",
+        "phraseBars": 8,
+        "brightness": 0.37,
+        "sounds": {
+          "bass": "sub",
+          "chords": "glass",
+          "lead": "pluck",
+          "drums": "lofi",
+          "fx": "tape"
+        }
+      },
+      "sources": [
+        {
+          "name": "SoundCloud · Minimal Tech House 2026",
+          "url": "https://soundcloud.com/stories/post/minimal-tech-house-playlist"
+        },
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        }
+      ]
+    },
+    {
+      "style": "afro-house",
+      "bpm": 122,
+      "swing": 0.28,
+      "intensity": 0.55,
+      "density": 0.52,
+      "evolution": {
+        "melody": "answering",
+        "rhythm": "syncopated",
+        "bass": "alternating",
+        "harmony": "open",
+        "arrangement": "extended",
+        "phraseBars": 8,
+        "brightness": 0.54,
+        "sounds": {
+          "bass": "sub",
+          "chords": "pad",
+          "lead": "marimba",
+          "drums": "organic",
+          "fx": "dark"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        },
+        {
+          "name": "MIDiA / Splice · Sounds of 2026",
+          "url": "https://www.midiaresearch.com/sounds-of-2026"
+        }
+      ]
+    },
+    {
+      "style": "afro-tech",
+      "bpm": 125,
+      "swing": 0.22,
+      "intensity": 0.71,
+      "density": 0.63,
+      "evolution": {
+        "melody": "oscillating",
+        "rhythm": "rolling",
+        "bass": "alternating",
+        "harmony": "open",
+        "arrangement": "balanced",
+        "phraseBars": 8,
+        "brightness": 0.66,
+        "sounds": {
+          "bass": "saw",
+          "chords": "glass",
+          "lead": "pluck",
+          "drums": "organic",
+          "fx": "dark"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        },
+        {
+          "name": "MIDiA / Splice · Sounds of 2026",
+          "url": "https://www.midiaresearch.com/sounds-of-2026"
+        }
+      ]
+    },
+    {
+      "style": "melodic-house",
+      "bpm": 124,
+      "swing": 0.12,
+      "intensity": 0.58,
+      "density": 0.55,
+      "evolution": {
+        "melody": "ascending",
+        "rhythm": "spacious",
+        "bass": "sustained",
+        "harmony": "sevenths",
+        "arrangement": "extended",
+        "phraseBars": 8,
+        "brightness": 0.52,
+        "sounds": {
+          "bass": "sub",
+          "chords": "pad",
+          "lead": "pluck",
+          "drums": "808",
+          "fx": "dark"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        },
+        {
+          "name": "MIDiA / Splice · Sounds of 2026",
+          "url": "https://www.midiaresearch.com/sounds-of-2026"
+        }
+      ]
+    },
+    {
+      "style": "melodic-techno",
+      "bpm": 128,
+      "swing": 0.12,
+      "intensity": 0.77,
+      "density": 0.62,
+      "evolution": {
+        "melody": "ascending",
+        "rhythm": "rolling",
+        "bass": "alternating",
+        "harmony": "suspended",
+        "arrangement": "extended",
+        "phraseBars": 8,
+        "brightness": 0.65,
+        "sounds": {
+          "bass": "reese",
+          "chords": "superpad",
+          "lead": "supersaw",
+          "drums": "909",
+          "fx": "dark"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        },
+        {
+          "name": "MIDiA / Splice · Sounds of 2026",
+          "url": "https://www.midiaresearch.com/sounds-of-2026"
+        }
+      ]
+    },
+    {
+      "style": "indie-dance",
+      "bpm": 126,
+      "swing": 0.19,
+      "intensity": 0.72,
+      "density": 0.58,
+      "evolution": {
+        "melody": "oscillating",
+        "rhythm": "syncopated",
+        "bass": "short",
+        "harmony": "open",
+        "arrangement": "balanced",
+        "phraseBars": 4,
+        "brightness": 0.7,
+        "sounds": {
+          "bass": "reese",
+          "chords": "stab",
+          "lead": "chop",
+          "drums": "909",
+          "fx": "dark"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Indie Tech (29 settembre 2026)",
+          "url": "https://www.beatportal.com/articles/1651666-beatport-launches-new-genre-indie-tech"
+        },
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        }
+      ]
+    },
+    {
+      "style": "uk-garage",
+      "bpm": 132,
+      "swing": 0.48,
+      "intensity": 0.66,
+      "density": 0.62,
+      "evolution": {
+        "melody": "answering",
+        "rhythm": "syncopated",
+        "bass": "alternating",
+        "harmony": "sevenths",
+        "arrangement": "balanced",
+        "phraseBars": 4,
+        "brightness": 0.52,
+        "sounds": {
+          "bass": "organ",
+          "chords": "rhodes",
+          "lead": "chop",
+          "drums": "lofi",
+          "fx": "tape"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Global DJ buying 2026 (15 dicembre)",
+          "url": "https://www.beatportal.com/articles/1747712-globetracking-2026-what-the-worlds-djs-are-buying-on-beatport"
+        },
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        }
+      ]
+    },
+    {
+      "style": "speed-garage",
+      "bpm": 138,
+      "swing": 0.4,
+      "intensity": 0.76,
+      "density": 0.66,
+      "evolution": {
+        "melody": "oscillating",
+        "rhythm": "rolling",
+        "bass": "short",
+        "harmony": "triads",
+        "arrangement": "compact",
+        "phraseBars": 4,
+        "brightness": 0.71,
+        "sounds": {
+          "bass": "reese",
+          "chords": "stab",
+          "lead": "chop",
+          "drums": "909",
+          "fx": "dark"
+        }
+      },
+      "sources": [
+        {
+          "name": "MIDiA / Splice · Sounds of 2026",
+          "url": "https://www.midiaresearch.com/sounds-of-2026"
+        },
+        {
+          "name": "Beatportal · Global DJ buying 2026 (15 dicembre)",
+          "url": "https://www.beatportal.com/articles/1747712-globetracking-2026-what-the-worlds-djs-are-buying-on-beatport"
+        }
+      ]
+    },
+    {
+      "style": "bass-house",
+      "bpm": 130,
+      "swing": 0.17,
+      "intensity": 0.81,
+      "density": 0.62,
+      "evolution": {
+        "melody": "oscillating",
+        "rhythm": "syncopated",
+        "bass": "short",
+        "harmony": "open",
+        "arrangement": "compact",
+        "phraseBars": 4,
+        "brightness": 0.79,
+        "sounds": {
+          "bass": "reese",
+          "chords": "stab",
+          "lead": "chop",
+          "drums": "edm",
+          "fx": "festival"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Global DJ buying 2026 (15 dicembre)",
+          "url": "https://www.beatportal.com/articles/1747712-globetracking-2026-what-the-worlds-djs-are-buying-on-beatport"
+        },
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        }
+      ]
+    },
+    {
+      "style": "latin-tech",
+      "bpm": 128,
+      "swing": 0.27,
+      "intensity": 0.68,
+      "density": 0.59,
+      "evolution": {
+        "melody": "answering",
+        "rhythm": "syncopated",
+        "bass": "alternating",
+        "harmony": "triads",
+        "arrangement": "balanced",
+        "phraseBars": 4,
+        "brightness": 0.64,
+        "sounds": {
+          "bass": "saw",
+          "chords": "stab",
+          "lead": "marimba",
+          "drums": "organic",
+          "fx": "tape"
+        }
+      },
+      "sources": [
+        {
+          "name": "Beatportal · Mid-year review 2026",
+          "url": "https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review"
+        }
+      ]
+    }
+  ]
+}
